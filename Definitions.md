@@ -3,7 +3,12 @@
 Atomic unit of wardrobe. 
 
 ### Type
-Topwear -> T-Shirts, Shirts(casual, formal), Sweatshirts, jackets, blazers, kurtis(long and short), kurtas(long and short), dresses(mini, midi, maxi), tops, shrugs; Bottomwear -> Pyjamas, jeans, trousers, skirts, shorts, pants, plazzos, salwar, chudidaar, track pants ; Full body -> Sarees, Jump suits, lehnga ; Innerwear -> underwears, under shirt, tank tops, bras; Footwear -> shoes(casual, formal, sports), andals, heels, flip flops, ballerinas, boots, socks; Accessories -> sunglasses, earrings, bracelets, necklaces, watches, bags, dupatta, caps, rings, anklets
+* Topwear -> tees, shirts (casual, formal), sweatshirts, jackets, blazers, kurtis(long and short), kurtas(long and short), tops, shrugs
+* Bottomwear -> pajamas, jeans, trousers, skirts, shorts, pants, palazzos, salwar, churidar, track pants
+* Single-piece -> sarees, jumpsuits, lehenga, dresses(mini, midi, maxi)
+* Innerwear -> underwear, undershirt, tank tops, bras
+* Footwear -> shoes(casual, formal, sports), sandals, heels, flip flops, ballerinas, boots, socks
+* Accessories -> sunglasses, earrings, bracelets, necklaces, watches, bags, dupattas, caps, rings, anklets
 
 ### Time
 day, night
