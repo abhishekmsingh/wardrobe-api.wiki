@@ -1,8 +1,10 @@
-[[__toc__]]
-
 ## Format
 ### Reason
 ### Consequences
+
+
+***
+
 
 ## Separate Image API for Items
 ### Reason
